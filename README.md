@@ -28,7 +28,7 @@ agents_on_call     24/7        # they work while I sleep
 
 ```console
 $ tail -1 ops.log
-2026-12-21 10:20 UTC · this README rebuilt itself. no humans were involved.
+2026-12-22 09:58 UTC · this README rebuilt itself. no humans were involved.
 
 $ uptime
 automating the mundane since it first annoyed me█
